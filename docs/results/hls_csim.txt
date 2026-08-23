@@ -1,0 +1,5 @@
+[PASS] Zero block test
+[PASS] Constant block test
+[PASS] Pattern block test
+ALL TESTS PASSED
+INFO: [SIM 1] CSim done with 0 errors.
